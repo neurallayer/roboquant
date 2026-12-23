@@ -41,6 +41,7 @@ internal class CurrencyTest {
             Currency.BTC
             Currency.ETH
             Currency.USDT
+            Currency.XNO
             true
         }
     }
