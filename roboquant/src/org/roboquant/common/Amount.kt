@@ -251,6 +251,12 @@ val Number.USDT: Amount
     get() = Amount(Currency.USDT, toDouble())
 
 /**
+ * Amount in [Currency.XNO]
+ */
+val Number.XNO: Amount
+    get() = Amount(Currency.XNO, toDouble())
+
+/**
  * Add all the amounts together and return the resulting wallet.
  */
 fun Collection<Amount>.toWallet(): Wallet {

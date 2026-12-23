@@ -76,8 +76,8 @@ internal class AmountTest {
     @Test
     fun predefinedCurrencies() {
         val wallet = 1.EUR + 1.USD + 1.JPY + 1.GBP + 1.CHF + 1.AUD + 1.CAD +
-                1.CNY + 1.HKD + 1.NZD + 1.RUB + 1.INR + 1.BTC + 1.ETH + 1.USDT + 1.KRW
-        assertEquals(16, wallet.currencies.size)
+                1.CNY + 1.HKD + 1.NZD + 1.RUB + 1.INR + 1.BTC + 1.ETH + 1.USDT + 1.KRW + 1.XNO
+        assertEquals(17, wallet.currencies.size)
     }
 
     @Test

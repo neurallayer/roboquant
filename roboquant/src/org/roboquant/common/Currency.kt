@@ -155,6 +155,12 @@ class Currency private constructor(val currencyCode: String) {
         val USDT: Currency = getInstance("USDT", 2)
 
         /**
+         * Nano (XNO), a fee-less cryptocurrency. Its smallest unit is 10^-30 XNO (raw), but prices and balances
+         * are commonly shown with 6 fraction digits.
+         */
+        val XNO: Currency = getInstance("XNO", 6)
+
+        /**
          * For all already registered currencies increase the number of display digits with [extraDigits]. This doesn't
          * change calculations, only the way currency amounts are displayed.
          *
